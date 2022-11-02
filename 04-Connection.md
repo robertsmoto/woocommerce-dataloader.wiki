@@ -1,6 +1,6 @@
 `from connection.connection import Connect`
 
-The connection class is an interface to interact with the wdp and client database and well as the python subprocess commands, and is smart enough to switch locations based on the settings.py file. The class is dependent on the Config() and Log() classes
+The connection class is an interface to interact with the wdp and client database and well as the py.subprocess commands. It is smart enough to switch locations based on the settings.py file. The class is dependent on the Config() and Log() classes
 
 ```
 from config.config import Config
