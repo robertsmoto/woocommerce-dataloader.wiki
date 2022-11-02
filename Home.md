@@ -10,6 +10,6 @@ Opting to use the wordpress-cli is a way of overcoming the mystery of how wordpr
 
 There are two uses of 'cli' in these documents.
 
-The first is an abbreviation of client, or 'cli' which we use to designate a server, which are distinguished between wordpress 'wdp' and client 'cli'. You may wish to change client to your actual client name such as ACME 'acm' in the future to avoid any confusion.
+The first is an abbreviation of client, or 'cli' which we use to designate a server. Servers are distinguished between wordpress 'wdp' and client 'cli'. You may wish to change client to your actual client name such as ACME 'acm' in the future to avoid the confusion between client 'cli' and command line interface (abbreviated CLI).
 
 The second is CLI which is an abbreviation for command line interface such as the wordpress-woocommerce cli. There may be places in the wiki that provide unnecessary confusion. Apologies in advance.
