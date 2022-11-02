@@ -14,7 +14,7 @@ The first is an abbreviation of client, or 'cli' which we use to designate a ser
 The second is CLI which is an abbreviation for command line interface such as the wordpress-woocommerce cli. There may be places in the wiki that provide unnecessary confusion. Apologies in advance.
 
 # Methods
-We organized functions into 'methods' directories. For instance you can find a number of .py files in /product/methods. In order to use `from .methods import *` it is necessary to maintain the methods dir `__ini__.py` file. This file should look somethings like this:
+We organized functions into 'methods' directories. For example, you can find a number of .py files in /product/methods. In order to use `from .methods import *` it is necessary to maintain the methods dir `__ini__.py` file. This file should look somethings like this:
 ```
 from . import module1
 from . import module2
