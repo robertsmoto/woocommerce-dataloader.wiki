@@ -19,3 +19,21 @@ class NormalChecker(Checker):
         # find_products_wo_images
 
 ```
+CheckerData needs Config(), Connect() and Log() classes. A Checker() is dependent on a CheckerData() dataclass. It can be used like this:
+```
+from config.config import Config
+from connection.connection import Connect
+from log.log import Log
+from data.data import CheckerData
+from checker.checker import NormalChecker
+
+conf = Config(settings, config_path)
+log = Log(conf)
+cnx = Connect(conf, log)
+
+cd = CheckerData(conf, cnx, log)
+nc = NormalChecker(cd)
+nc.Check()
+del(nc) #<-- done with it
+
+```
