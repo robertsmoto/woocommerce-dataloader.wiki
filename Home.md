@@ -14,7 +14,7 @@ The first is an abbreviation of client, or 'cli' which we use to designate a ser
 The second is CLI which is an abbreviation for command line interface such as the wordpress-woocommerce cli. There may be places in the wiki that provide unnecessary confusion. Apologies in advance.
 
 # Methods
-We organized functions into 'methods' directories. For instance you can find a number of .py files in /product/methods. In order to use `from .methods import *` it is necessary to maintain the methods dir __ini__.py file. This file should look somethings like this:
+We organized functions into 'methods' directories. For instance you can find a number of .py files in /product/methods. In order to use `from .methods import *` it is necessary to maintain the methods dir `__ini__.py` file. This file should look somethings like this:
 ```
 from . import module1
 from . import module2
@@ -29,7 +29,9 @@ Then you can use the methods like this:
 from .methods import *
 
 xx = module1.main()
-yy - module2.main()
+yy = module2.main()
 ```
-The drawback to using this pattern is you must maintain the __ini__.py file for each 'methods' directory.
+The drawback to using this pattern is you must maintain the `__ini__.py` file for each **methods** directory.
 The benefit is that your imports are greatly simplified by using `from .methods import *`. Pick your poison.
+# Query Strings
+We organized query strings into /dir/qstrs/qstrs.py files. We did this to keep the bulk of query strings out of our main codebase. Do it how you like, we found this way useful.
