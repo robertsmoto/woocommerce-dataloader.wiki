@@ -2,6 +2,16 @@
 
 The config class is written to accept a config.json file that contains sensitive password-related information and a settings.py file that holds the application settings.
 
+After you instantiate the Config class, both the config.json and settings.py files are combined and available as a python dictionary.
+```
+from config.settings import SETTINGS
+
+config_path = "/dir/to/config.json"
+conf = Config(SETTINGS, config_path) #<-- instantiate the Config class
+log_file = conf.conf.get('LOG_FILE', '') #<-- from config.json
+debug = conf.conf.get('debugOutput', False) #<-- from settings.py
+```
+
 # config.json
 You can find /config/example-config.json file. However it is best to locate the final config.json file at /var/wcdataloader/config.json and keep it outside of your source codebase. You can also use an environment variable to change the location when you run the app such as:
 ```
