@@ -36,3 +36,5 @@ The drawback to using this pattern is you must maintain the `__ini__.py` file fo
 The benefit is that your imports are greatly simplified by using `from .methods import *`. Pick your poison.
 # Query Strings
 We organized query strings into /dir/qstrs/qstrs.py files. We did this to keep the bulk of query strings out of our main codebase. Do it how you like, we found this way useful.
+# Python Version
+At the time of this writing, some of the project dependencies were only valid for up to Python 3.8. Double check the project /config/requirements.txt file before installing Python > 3.8.
