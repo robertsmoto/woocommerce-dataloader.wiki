@@ -1,6 +1,6 @@
 `from processor.processor import Processor`
 
-Processor is an abstract base class. It is dependent on Config(), Connect() and Log() classes. Which are available using self.conf, self.cnx and self.log respectively.
+Processor is an abstract base class. It is dependent on Config(), Connect() and Log() classes. After a processor class is instantiated, the dependencies are available using self.conf, self.cnx and self.log respectively.
 
 The Processor.process method requires a ProcessorData dataclass and returns the same.
 
@@ -17,7 +17,7 @@ print(f"starting data {data}")
 
 img = Image(conf, cnx, log)
 data = img.process(data)
-del(img) #<-- img processor no longer needed
+del(img) #<-- img processor is no longer needed
 
 print(f"processed data {data}") #<-- the data lives on ...
 
