@@ -20,7 +20,7 @@ class ProcessorData:
 
     product_data: list = field(default_factory=list)
     cleaned_data: list = field(default_factory=list)
-    tab_pid_group: int = 0
+    cli_pid_group: int = 0
     # 'wdp_id' and 'crud_operation' additionally set on each record
 
     komplexity: str = 'simple'
