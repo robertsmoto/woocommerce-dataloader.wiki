@@ -81,3 +81,9 @@ SETTINGS = {
     'other3': True,  # normal = True
 }
 ```
+# requirements.txt
+The requirements.txt file is located at /config/requirements.txt. Install the requirements with pip.
+```
+# <activate your python environment first>
+python3 -m pip install -r /config/requirements.txt
+```
