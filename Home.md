@@ -7,9 +7,29 @@ This solution is written in Python and uses the py.subproces package to carry co
 Opting to use the wordpress-cli is a way of overcoming the mystery of how wordpress-woocommerce handles and stores data, which is confusing to say the least.
 
 # CLI Notation
-
 There are two uses of 'cli' in these documents.
 
 The first is an abbreviation of client, or 'cli' which we use to designate a server. Servers are distinguished between wordpress 'wdp' and client 'cli'. You may wish to change client to your actual client name such as ACME 'acm' in the future to avoid the confusion between client 'cli' and command line interface (abbreviated CLI).
 
 The second is CLI which is an abbreviation for command line interface such as the wordpress-woocommerce cli. There may be places in the wiki that provide unnecessary confusion. Apologies in advance.
+
+# Methods
+We organized functions into 'methods' directories. For instance you can find a number of .py files in /product/methods. In order to use `from .methods import *` it is necessary to maintain the methods dir __ini__.py file. This file should look somethings like this:
+```
+from . import module1
+from . import module2
+
+__all__ = [
+  'module1',
+  'module2'
+]
+```
+Then you can use the methods like this:
+```
+from .methods import *
+
+xx = module1.main()
+yy - module2.main()
+```
+The drawback to using this pattern is you must maintain the __ini__.py file for each 'methods' directory.
+The benefit is that your imports are greatly simplified by using `from .methods import *`. Pick your poison.
